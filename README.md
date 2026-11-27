@@ -246,19 +246,11 @@ IT Manager | Project Lead | Full Stack Web Developer | Infrastructure & Network 
 
 # 🚀 Featured Projects
 
-## 🍔 ALBURGUER — Restaurant Web App (PWA)
+## 🍔 ALBURGER — Restaurant Web App (PWA)
 
 Installable PWA for iOS and Android for a burger restaurant. Team of 3 — I lead the frontend.
 
 `HTML5` `CSS3` `JavaScript` `PWA` `Node.js API` `MongoDB` `Brevo` `Railway`
-
----
-
-## 🛒 HUBIX Market — Local Marketplace
-
-City-based local marketplace (currently Los Reyes, Michoacán), built as a PWA.
-
-`HTML5` `CSS3` `Vanilla JS` `PWA` `MongoDB` `Railway`
 
 ---
 
